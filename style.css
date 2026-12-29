@@ -1,0 +1,33 @@
+body {
+    background-color: #f0f4f8;
+    color: #333;
+    padding: 50px;
+    padding-top: 150px;
+    font-style: italic;
+    font-family: "Playfair";
+}
+
+h1 {
+    color: #0066cc;
+}
+
+.anc {
+    background-size: cover;
+    height: 100vh;
+}
+
+.idea-heading {
+    font-size: 18px;
+    font-weight: bold;
+    color: #222222;
+}
+
+.height {
+    height: 100px;
+    width: 100px;
+}
+
+.center {
+    text-align: center;
+    align-content: center;
+}
